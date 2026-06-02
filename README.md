@@ -4,18 +4,6 @@ A beginner-friendly Data Engineering project that extracts recently played songs
 
 ---
 
-# Table of Contents
-
-* [Overview](#overview)
-* [Tech Stack](#tech-stack)
-* [Project Workflow](#project-workflow)
-* [Project Output & Results](#project-output--results)
-* [Project Structure](#project-structure)
-* [How to Run](#how-to-run)
-* [Future Improvements](#future-improvements)
-
----
-
 # Overview
 
 This project was built to understand the basics of an ETL pipeline using real Spotify listening data.
@@ -81,7 +69,6 @@ spotify-etl-pipeline/
 ├── requirements.txt        # Python libraries required for execution
 ├── README.md               # Project documentation
 └── .gitignore              # Ignores unnecessary and sensitive files
-
 
 ---
 
