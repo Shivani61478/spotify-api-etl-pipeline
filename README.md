@@ -84,7 +84,8 @@ spotify-etl-pipeline/
 
 
 ---
-#  How to Run
+
+# How to Run
 
 ## Clone Repository
 ```bash
