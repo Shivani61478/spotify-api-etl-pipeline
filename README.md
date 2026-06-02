@@ -82,43 +82,35 @@ spotify-etl-pipeline/
 ├── README.md               # Project documentation
 └── .gitignore              # Ignores unnecessary and sensitive files
 
----
 
-# How to Run
+---
+#  How to Run
 
 ## Clone Repository
-
 ```bash
-git clone https://github.com/yourusername/spotify-etl-pipeline.git
+git clone https://github.com/Shivani61478/spotify-api-etl-pipeline.git
 ```
-
 ## Install Dependencies
-
 ```bash
 pip install -r requirements.txt
 ```
-
 ## Configure Private Spotify Credentials
-
 To protect your system from credentials leaks, create a `.vscode` directory at the root level of your project and add a `settings.json` file to inject your tokens into the environment securely:
 
 ```json
 {
     "terminal.integrated.env.windows": {
-        "SPOTIFY_CLIENT_ID": "your_actual_client_id_here",
-        "SPOTIFY_CLIENT_SECRET": "your_actual_client_secret_here"
+        "SPOTIPY_CLIENT_ID": "your_actual_client_id_here",
+        "SPOTIPY_CLIENT_SECRET": "your_actual_client_secret_here",
+        "SPOTIPY_REDIRECT_URI": "http://localhost:8888/callback"
     }
 }
 ```
-
 ## Run Project
-
 ```bash
 python main.py
 ```
-
 ---
-
 # Future Improvements
 
 * PostgreSQL Integration
