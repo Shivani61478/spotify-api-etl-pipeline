@@ -1,0 +1,10 @@
+# 1. Hide VS Code settings (Where your real secret keys are stored!)
+.vscode/
+
+# 2. Hide Spotify tokens and python internal cache files
+.cache
+__pycache__/
+*.pyc
+
+# 3. Hide your local database file
+my_played_tracks.sqlite
